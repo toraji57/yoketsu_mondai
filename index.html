@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>基礎経絡経穴学 要穴・部位クイズ</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --sub: #64748b;
+      --border: #cbd5e1;
+      --correct: #ef4444;
+      --wrong: #3b82f6;
+      --disabled: #e2e8f0;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 16px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    header h1 {
+      font-size: 1.1rem;
+      margin: 0;
+      color: var(--primary-dark);
+    }
+    .btn-home {
+      background: #e2e8f0;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      margin-bottom: 16px;
+    }
+    .top-title {
+      text-align: center;
+      font-size: 1.4rem;
+      margin: 12px 0 24px;
+      font-weight: bold;
+    }
+    .mode-btn {
+      display: block;
+      width: 100%;
+      padding: 18px;
+      margin-bottom: 14px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: bold;
+      text-align: left;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(37,99,235,0.2);
+    }
+    .mode-btn span {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: normal;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+    .option-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px;
+      background: #f1f5f9;
+      border-radius: 10px;
+      margin-top: 16px;
+      cursor: pointer;
+    }
+    .option-box input {
+      width: 22px;
+      height: 22px;
+      accent-color: var(--primary);
+    }
+    .question-header {
+      text-align: center;
+      padding: 12px;
+      background: #eff6ff;
+      border-radius: 10px;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 16px;
+    }
+    .point-name {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: var(--primary-dark);
+      letter-spacing: 0.05em;
+    }
+    .revealed-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .tag {
+      background: #dbeafe;
+      color: #1e40af;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+    .location-text {
+      font-size: 1.05rem;
+      font-weight: bold;
+      line-height: 1.7;
+      text-align: left;
+    }
+    .blank-slot {
+      display: inline-block;
+      background: #fef08a;
+      border-bottom: 2px solid #ca8a04;
+      color: #854d0e;
+      padding: 0 8px;
+      border-radius: 4px;
+      margin: 0 2px;
+    }
+    .step-label {
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: var(--sub);
+      margin-bottom: 10px;
+    }
+    .choices-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .choices-grid.two-col {
+      grid-template-columns: 1fr 1fr;
+    }
+    .choice-btn {
+      padding: 14px 12px;
+      background: #fff;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      color: var(--text);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s;
+    }
+    .choice-btn.selected {
+      border-color: var(--primary);
+      background: #eff6ff;
+      color: var(--primary-dark);
+    }
+    .choice-btn.disabled {
+      background: var(--disabled);
+      color: #94a3b8;
+      border-color: #cbd5e1;
+      pointer-events: none;
+    }
+    .choice-btn.correct-lock {
+      border-color: var(--correct);
+      background: #fef2f2;
+      color: #b91c1c;
+      pointer-events: none;
+    }
+    .section-block {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .section-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .judge-mark {
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+    .mark-correct { color: var(--correct); }
+    .mark-wrong { color: var(--wrong); }
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      background: #10b981;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    .submit-btn:disabled {
+      background: #94a3b8;
+      cursor: not-allowed;
+    }
+    /* Feedback Overlay */
+    #feedback-overlay {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      z-index: 999;
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+    #feedback-overlay.show { opacity: 1; }
+    .big-circle {
+      width: 160px;
+      height: 160px;
+      border: 18px solid var(--correct);
+      border-radius: 50%;
+      box-shadow: 0 0 20px rgba(239,68,68,0.4);
+    }
+    .big-cross {
+      position: relative;
+      width: 160px;
+      height: 160px;
+    }
+    .big-cross::before, .big-cross::after {
+      content: "";
+      position: absolute;
+      top: 70px;
+      left: 0;
+      width: 160px;
+      height: 20px;
+      background: var(--wrong);
+      border-radius: 10px;
+    }
+    .big-cross::before { transform: rotate(45deg); }
+    .big-cross::after { transform: rotate(-45deg); }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+
+<div id="feedback-overlay"></div>
+
+<div class="container">
+  <header>
+    <h1>基礎経絡経穴学 クイズ</h1>
+    <button id="home-btn" class="btn-home hidden" onclick="goHome()">トップへ</button>
+  </header>
+
+  <!-- トップ画面 -->
+  <div id="screen-top" class="card">
+    <div class="top-title">出題モードを選択</div>
+    <button class="mode-btn" onclick="startMode(1)">
+      ① 要穴名問題（部位問題）
+      <span>要穴名を見て、経脈名 → 要穴分類 → 部位穴埋めを回答</span>
+    </button>
+    <button class="mode-btn" onclick="startMode(2)">
+      ② 部位問題（要穴名問題）
+      <span>部位を見て、経脈名・要穴分類・要穴名をまとめて選択</span>
+    </button>
+
+    <label class="option-box" for="exclude-bo-yu">
+      <div>
+        <strong>募穴と背部兪穴無し</strong>
+        <div style="font-size:0.8rem; color:var(--sub);">ONにすると募穴・兪穴を出題から除外します</div>
+      </div>
+      <input type="checkbox" id="exclude-bo-yu">
+    </label>
+  </div>
+
+  <!-- モード1画面 -->
+  <div id="screen-mode1" class="hidden">
+    <div class="card">
+      <div class="question-header">
+        <div style="font-size:0.8rem; color:var(--sub);">要穴名</div>
+        <div id="m1-point-name" class="point-name"></div>
+        <div id="m1-revealed" class="revealed-tags"></div>
+      </div>
+
+      <div id="m1-location-box" class="question-header hidden" style="background:#fffbeb; border-color:#fde68a;">
+        <div style="font-size:0.8rem; color:#92400e; margin-bottom:4px;">部位（［　］に入る語句を選択）</div>
+        <div id="m1-location-text" class="location-text"></div>
+      </div>
+
+      <div id="m1-step-label" class="step-label"></div>
+      <div id="m1-choices" class="choices-grid"></div>
+    </div>
+  </div>
+
+  <!-- モード2画面 -->
+  <div id="screen-mode2" class="hidden">
+    <div class="card">
+      <div class="question-header" style="background:#fffbeb; border-color:#fde68a;">
+        <div style="font-size:0.8rem; color:#92400e; margin-bottom:4px;">この部位の経穴を答えよ</div>
+        <div id="m2-location-text" class="location-text"></div>
+      </div>
+
+      <div class="section-block">
+        <div class="section-title-row">
+          <span class="step-label" style="margin:0;">1. 経脈名</span>
+          <span id="m2-mark-meridian" class="judge-mark"></span>
+        </div>
+        <div id="m2-choices-meridian" class="choices-grid two-col"></div>
+      </div>
+
+      <div class="section-block">
+        <div class="section-title-row">
+          <span class="step-label" style="margin:0;">2. 兪穴・要穴</span>
+          <span id="m2-mark-type" class="judge-mark"></span>
+        </div>
+        <div id="m2-choices-type" class="choices-grid two-col"></div>
+      </div>
+
+      <div class="section-block" style="border-bottom:none; margin-bottom:6px;">
+        <div class="section-title-row">
+          <span class="step-label" style="margin:0;">3. 要穴名</span>
+          <span id="m2-mark-name" class="judge-mark"></span>
+        </div>
+        <div id="m2-choices-name" class="choices-grid two-col"></div>
+      </div>
+
+      <button id="m2-submit" class="submit-btn" onclick="judgeMode2()">決定</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// 正経十二経脈リスト
+const MERIDIANS = [
+  "手の太陰肺経", "手の陽明大腸経", "足の陽明胃経", "足の太陰脾経",
+  "手の少陰心経", "手の太陽小腸経", "足の太陽膀胱経", "足の少陰腎経",
+  "手の厥陰心包経", "手の少陽三焦経", "足の少陽胆経", "足の厥陰肝経"
+];
+
+// 五兪・五行穴・原郄絡募背部兪穴リスト
+const ACU_TYPES = [
+  "井(木)穴", "井(金)穴", "榮(火)穴", "榮(水)穴",
+  "兪(土)穴", "兪(木)穴", "経(金)穴", "経(火)穴",
+  "合(水)穴", "合(土)穴", "原穴", "郄穴", "絡穴", "募穴", "兪穴"
+];
+
+// PDF全12経脈データ
+const RAW_DATA = [
+  // 1. 手の太陰肺経
+  { name: "少商", meridian: "手の太陰肺経", types: ["井(木)穴"], loc: "母指、末節骨橈側、爪甲角の近位外方1分(指寸)、爪甲橈側縁の垂線と爪甲基底部の水平線との交点" },
+  { name: "魚際", meridian: "手の太陰肺経", types: ["榮(火)穴"], loc: "手掌、第1中手骨中点の橈側、赤白肉際" },
