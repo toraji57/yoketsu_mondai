@@ -373,3 +373,444 @@ const RAW_DATA = [
   // 1. 手の太陰肺経
   { name: "少商", meridian: "手の太陰肺経", types: ["井(木)穴"], loc: "母指、末節骨橈側、爪甲角の近位外方1分(指寸)、爪甲橈側縁の垂線と爪甲基底部の水平線との交点" },
   { name: "魚際", meridian: "手の太陰肺経", types: ["榮(火)穴"], loc: "手掌、第1中手骨中点の橈側、赤白肉際" },
+{ name: "太淵", meridian: "手の太陰肺経", types: ["兪(土)穴", "原穴"], loc: "手関節前外側、橈骨茎状突起と舟状骨の間、長母指外転筋腱の尺側陥凹部" },
+{ name: "経渠", meridian: "手の太陰肺経", types: ["経(金)穴"], loc: "前腕前外側、橈骨下端の橈側で外側に最も突出した部位と橈骨動脈の間、手関節掌側横紋の上方1寸" },
+{ name: "尺沢", meridian: "手の太陰肺経", types: ["合(水)穴"], loc: "肘前部、肘窩横紋上、上腕二頭筋腱外方の陥凹部" },
+{ name: "孔最", meridian: "手の太陰肺経", types: ["郄穴"], loc: "前腕前外側、尺沢と太淵を結ぶ線上、手関節掌側横紋の上方7寸" },
+{ name: "列欠", meridian: "手の太陰肺経", types: ["絡穴"], loc: "前腕橈側、長母指外転筋腱と短母指伸筋腱の間、手関節掌側横紋の上方1寸5分" },
+{ name: "中府", meridian: "手の太陰肺経", types: ["募穴"], loc: "前胸部、第1肋間と同じ高さ、鎖骨下窩の外側、前正中線の外方6寸" },
+{ name: "肺兪", meridian: "手の太陰肺経", types: ["兪穴"], loc: "上背部、第3胸椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 2. 手の陽明大腸経
+{ name: "商陽", meridian: "手の陽明大腸経", types: ["井(金)穴"], loc: "示指、末節骨橈側、爪甲角の近位外方1分(指寸)、爪甲橈側縁の垂線と爪甲基底部の水平線の交点" },
+{ name: "二間", meridian: "手の陽明大腸経", types: ["榮(水)穴"], loc: "示指、第2中手指節関節橈側の遠位陥凹部、赤白肉際" },
+{ name: "三間", meridian: "手の陽明大腸経", types: ["兪(木)穴"], loc: "手背、第2中手指節関節橈側の近位陥凹部" },
+{ name: "陽渓", meridian: "手の陽明大腸経", types: ["経(火)穴"], loc: "手関節後外側、手関節背側横紋橈側、橈骨茎状突起の遠位、タバコ窩(橈骨小窩)の陥凹部" },
+{ name: "曲池", meridian: "手の陽明大腸経", types: ["合(土)穴"], loc: "肘外側、尺沢と上腕骨外側上顆を結ぶ線上の中点" },
+{ name: "合谷", meridian: "手の陽明大腸経", types: ["原穴"], loc: "手背、第2中手骨中点の橈側" },
+{ name: "温溜", meridian: "手の陽明大腸経", types: ["郄穴"], loc: "前腕後外側、陽渓と曲池を結ぶ線上、手関節背側横紋の上方5寸" },
+{ name: "偏歴", meridian: "手の陽明大腸経", types: ["絡穴"], loc: "前腕後外側、陽渓と曲池を結ぶ線上、手関節背側横紋の上方3寸" },
+{ name: "天枢", meridian: "手の陽明大腸経", types: ["募穴"], loc: "上腹部、臍中央の外方2寸" },
+{ name: "大腸兪", meridian: "手の陽明大腸経", types: ["兪穴"], loc: "腰部、第4腰椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 3. 足の陽明胃経
+{ name: "厲兌", meridian: "足の陽明胃経", types: ["井(金)穴"], loc: "足の第2指、末節骨外側、爪甲角の近位外方1分(指寸)、爪甲外側縁の垂線と爪甲基底部の水平線の交点" },
+{ name: "内庭", meridian: "足の陽明胃経", types: ["榮(水)穴"], loc: "足背、第2・第3指間、みずかきの後縁、赤白肉際" },
+{ name: "陥谷", meridian: "足の陽明胃経", types: ["兪(木)穴"], loc: "足背、第2・第3中足骨間、第2中足指節関節の近位陥凹部" },
+{ name: "解渓", meridian: "足の陽明胃経", types: ["経(火)穴"], loc: "足関節前面、足関節前面中央の陥凹部、長母指伸筋腱と長指伸筋腱の間" },
+{ name: "足三里", meridian: "足の陽明胃経", types: ["合(土)穴"], loc: "下腿前面、犢鼻と解渓を結ぶ線上、犢鼻の下方3寸" },
+{ name: "衝陽", meridian: "足の陽明胃経", types: ["原穴"], loc: "足背、第2中足骨底部と中間楔状骨の間、足背動脈拍動部" },
+{ name: "梁丘", meridian: "足の陽明胃経", types: ["郄穴"], loc: "大腿前外側、外側広筋と大腿直筋腱外縁の間、膝蓋骨底の上方2寸" },
+{ name: "豊隆", meridian: "足の陽明胃経", types: ["絡穴"], loc: "下腿前外側、前脛骨筋の外縁、外果尖の上方8寸" },
+{ name: "中脘", meridian: "足の陽明胃経", types: ["募穴"], loc: "上腹部、前正中線上、臍中央の上方4寸" },
+{ name: "胃兪", meridian: "足の陽明胃経", types: ["兪穴"], loc: "上背部、第12胸椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 4. 足の太陰脾経
+{ name: "隠白", meridian: "足の太陰脾経", types: ["井(木)穴"], loc: "足の第1指、末節骨内側、爪甲角の近位内方1分(指寸)、爪甲内側縁の垂線と爪甲基底部の水平線の交点" },
+{ name: "大都", meridian: "足の太陰脾経", types: ["榮(火)穴"], loc: "足の第1指、第1中足指節関節内側の遠位陥凹部、赤白肉際" },
+{ name: "太白", meridian: "足の太陰脾経", types: ["兪(土)穴", "原穴"], loc: "足内側、第1中足指節関節内側の近位陥凹部、赤白肉際" },
+{ name: "商丘", meridian: "足の太陰脾経", types: ["経(金)穴"], loc: "足内側、内果の前下方、舟状骨粗面と内果尖の中央陥凹部" },
+{ name: "陰陵泉", meridian: "足の太陰脾経", types: ["合(水)穴"], loc: "下腿内側(脛側)、脛骨内側顆下縁と脛骨内縁が接する陥凹部" },
+{ name: "地機", meridian: "足の太陰脾経", types: ["郄穴"], loc: "下腿内側(脛側)、脛骨内縁の後際、陰陵泉の下方3寸" },
+{ name: "公孫", meridian: "足の太陰脾経", types: ["絡穴"], loc: "足内側、第1中足骨底内側の遠位陥凹部、赤白肉際" },
+{ name: "章門", meridian: "足の太陰脾経", types: ["募穴"], loc: "側腹部、第11肋骨端下縁" },
+{ name: "脾兪", meridian: "足の太陰脾経", types: ["兪穴"], loc: "上背部、第11胸椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 5. 手の少陰心経
+{ name: "少衝", meridian: "手の少陰心経", types: ["井(木)穴"], loc: "小指、末節骨橈側、爪甲角の近位外方1分(指寸)、爪甲橈側縁の垂線と爪甲基底部の水平線との交点" },
+{ name: "少府", meridian: "手の少陰心経", types: ["榮(火)穴"], loc: "手掌、第5中手指節関節の近位端と同じ高さ、第4・第5中手骨の間" },
+{ name: "神門", meridian: "手の少陰心経", types: ["兪(土)穴", "原穴"], loc: "手関節前内側、尺側手根屈筋腱の橈側縁、手関節掌側横紋上" },
+{ name: "霊道", meridian: "手の少陰心経", types: ["経(金)穴"], loc: "前腕前内側、尺側手根屈筋腱の橈側縁、手関節掌側横紋の上方1寸5分" },
+{ name: "少海", meridian: "手の少陰心経", types: ["合(水)穴"], loc: "肘前内側、上腕骨内側上顆の前縁、肘窩横紋と同じ高さ" },
+{ name: "陰郄", meridian: "手の少陰心経", types: ["郄穴"], loc: "前腕前内側、尺側手根屈筋腱の橈側縁、手関節掌側横紋の上方5分" },
+{ name: "通里", meridian: "手の少陰心経", types: ["絡穴"], loc: "前腕前内側、尺側手根屈筋腱の橈側縁、手関節掌側横紋の上方1寸" },
+{ name: "巨闕", meridian: "手の少陰心経", types: ["募穴"], loc: "上腹部、前正中線上、臍中央の上方6寸" },
+{ name: "心兪", meridian: "手の少陰心経", types: ["兪穴"], loc: "上背部、第5胸椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 6. 手の太陽小腸経
+{ name: "少沢", meridian: "手の太陽小腸経", types: ["井(金)穴"], loc: "小指、末節骨尺側、爪甲角の近位内方1分(指寸)、爪甲尺側縁の垂線と爪甲基底部の水平線との交点" },
+{ name: "前谷", meridian: "手の太陽小腸経", types: ["榮(水)穴"], loc: "小指、第5中手指節関節尺側の遠位陥凹部、赤白肉際" },
+{ name: "後渓", meridian: "手の太陽小腸経", types: ["兪(木)穴"], loc: "手背、第5中手指節関節尺側の近位陥凹部、赤白肉際" },
+{ name: "陽谷", meridian: "手の太陽小腸経", types: ["経(火)穴"], loc: "手関節後内側、三角骨と尺骨茎状突起の間の陥凹部" },
+{ name: "小海", meridian: "手の太陽小腸経", types: ["合(土)穴"], loc: "肘後内側、肘頭と上腕骨内側上顆の間の陥凹部" },
+{ name: "腕骨", meridian: "手の太陽小腸経", types: ["原穴"], loc: "手関節後内側、第5中手骨底部と三角骨の間の陥凹部、赤白肉際" },
+{ name: "養老", meridian: "手の太陽小腸経", types: ["郄穴"], loc: "前腕後内側、尺骨頭橈側の陥凹部、手関節背側横紋の上方1寸" },
+{ name: "支正", meridian: "手の太陽小腸経", types: ["絡穴"], loc: "前腕後内側、尺骨内縁と尺側手根屈筋の間、手関節背側横紋の上方5寸" },
+{ name: "関元", meridian: "手の太陽小腸経", types: ["募穴"], loc: "下腹部、前正中線上、臍中央の下方3寸" },
+{ name: "小腸兪", meridian: "手の太陽小腸経", types: ["兪穴"], loc: "仙骨部、第1後仙骨孔と同じ高さ、正中仙骨稜の外方1寸5分" },
+// 7. 足の太陽膀胱経
+{ name: "至陰", meridian: "足の太陽膀胱経", types: ["井(金)穴"], loc: "足の第5指、末節骨外側、爪甲角の近位外方1分(指寸)、爪甲外側縁の垂線と爪甲基底部の水平線の交点" },
+{ name: "足通谷", meridian: "足の太陽膀胱経", types: ["榮(水)穴"], loc: "足の第5指、第5中足指節関節外側の遠位陥凹部、赤白肉際" },
+{ name: "束骨", meridian: "足の太陽膀胱経", types: ["兪(木)穴"], loc: "足外側、第5中足指節関節外側の近位陥凹部、赤白肉際" },
+{ name: "崑崙", meridian: "足の太陽膀胱経", types: ["経(火)穴"], loc: "足関節後外側、外果尖とアキレス腱の間の陥凹部" },
+{ name: "委中", meridian: "足の太陽膀胱経", types: ["合(土)穴"], loc: "膝後面、膝窩横紋の中点" },
+{ name: "京骨", meridian: "足の太陽膀胱経", types: ["原穴"], loc: "足外側、第5中足骨粗面の遠位、赤白肉際" },
+{ name: "金門", meridian: "足の太陽膀胱経", types: ["郄穴"], loc: "足背、外果前縁の遠位、第5中足骨粗面の後方、立方骨下方の陥凹部" },
+{ name: "飛揚", meridian: "足の太陽膀胱経", types: ["絡穴"], loc: "下腿後外側、腓腹筋外側頭下縁とアキレス腱の間、崑崙の上方7寸" },
+{ name: "中極", meridian: "足の太陽膀胱経", types: ["募穴"], loc: "下腹部、前正中線上、臍中央の下方4寸" },
+{ name: "膀胱兪", meridian: "足の太陽膀胱経", types: ["兪穴"], loc: "仙骨部、第2後仙骨孔と同じ高さ、正中仙骨稜の外方1寸5分" },
+// 8. 足の少陰腎経
+{ name: "湧泉", meridian: "足の少陰腎経", types: ["井(木)穴"], loc: "足底、足指屈曲時、足底の最陥凹部" },
+{ name: "然谷", meridian: "足の少陰腎経", types: ["榮(火)穴"], loc: "足内側、舟状骨粗面の下方、赤白肉際" },
+{ name: "太渓", meridian: "足の少陰腎経", types: ["兪(土)穴", "原穴"], loc: "足関節後内側、内果尖とアキレス腱の間の陥凹部" },
+{ name: "復溜", meridian: "足の少陰腎経", types: ["経(金)穴"], loc: "下腿後内側、アキレス腱の前縁、内果尖の上方2寸" },
+{ name: "陰谷", meridian: "足の少陰腎経", types: ["合(水)穴"], loc: "膝後内側、半腱様筋腱の外縁、膝窩横紋上" },
+{ name: "水泉", meridian: "足の少陰腎経", types: ["郄穴"], loc: "足内側、太渓の下方1寸、踵骨隆起前方の陥凹部" },
+{ name: "大鍾", meridian: "足の少陰腎経", types: ["絡穴"], loc: "足内側、内果後下方、踵骨上方、アキレス腱付着部内側前方の陥凹部" },
+{ name: "京門", meridian: "足の少陰腎経", types: ["募穴"], loc: "側腹部、第12肋骨端下縁" },
+{ name: "腎兪", meridian: "足の少陰腎経", types: ["兪穴"], loc: "腰部、第2腰椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 9. 手の厥陰心包経
+{ name: "中衝", meridian: "手の厥陰心包経", types: ["井(木)穴"], loc: "中指、中指先端中央" },
+{ name: "労宮", meridian: "手の厥陰心包経", types: ["榮(火)穴"], loc: "手掌、第2・第3中手骨間、中手指節関節の近位陥凹部" },
+{ name: "大陵", meridian: "手の厥陰心包経", types: ["兪(土)穴", "原穴"], loc: "手関節前面、長掌筋腱と橈側手根屈筋腱の間、手関節掌側横紋上" },
+{ name: "間使", meridian: "手の厥陰心包経", types: ["経(金)穴"], loc: "前腕前面、長掌筋腱と橈側手根屈筋腱の間、手関節掌側横紋の上方3寸" },
+{ name: "曲沢", meridian: "手の厥陰心包経", types: ["合(水)穴"], loc: "肘前面、肘窩横紋上、上腕二頭筋腱内方の陥凹部" },
+{ name: "郄門", meridian: "手の厥陰心包経", types: ["郄穴"], loc: "前腕前面、長掌筋腱と橈側手根屈筋腱の間、手関節掌側横紋の上方5寸" },
+{ name: "内関", meridian: "手の厥陰心包経", types: ["絡穴"], loc: "前腕前面、長掌筋腱と橈側手根屈筋腱の間、手関節掌側横紋の上方2寸" },
+{ name: "膻中", meridian: "手の厥陰心包経", types: ["募穴"], loc: "前胸部、前正中線上、第4肋間と同じ高さ" },
+{ name: "厥陰兪", meridian: "手の厥陰心包経", types: ["兪穴"], loc: "上背部、第4胸椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 10. 手の少陽三焦経
+{ name: "関衝", meridian: "手の少陽三焦経", types: ["井(金)穴"], loc: "薬指、末節骨尺側、爪甲角から近位内方1分(指寸)、爪甲尺側縁の垂線と爪甲基底部の水平線との交点" },
+{ name: "液門", meridian: "手の少陽三焦経", types: ["榮(水)穴"], loc: "手背、薬指と小指の間、みずかきの近位陥凹部、赤白肉際" },
+{ name: "中渚", meridian: "手の少陽三焦経", types: ["兪(木)穴"], loc: "手背、第4・第5中手骨間、第4中手指節関節の近位陥凹部" },
+{ name: "支溝", meridian: "手の少陽三焦経", types: ["経(火)穴"], loc: "前腕後面、橈骨と尺骨の骨間の中点、手関節背側横紋の上方3寸" },
+{ name: "天井", meridian: "手の少陽三焦経", types: ["合(土)穴"], loc: "肘後面、肘頭の上方1寸、陥凹部" },
+{ name: "陽池", meridian: "手の少陽三焦経", types: ["原穴"], loc: "手関節後面、総指伸筋腱の尺側陥凹部、手関節背側横紋上" },
+{ name: "会宗", meridian: "手の少陽三焦経", types: ["郄穴"], loc: "前腕後面、尺骨の橈側縁、手関節背側横紋の上方3寸" },
+{ name: "外関", meridian: "手の少陽三焦経", types: ["絡穴"], loc: "前腕後面、橈骨と尺骨の骨間の中点、手関節背側横紋の上方2寸" },
+{ name: "石門", meridian: "手の少陽三焦経", types: ["募穴"], loc: "下腹部、前正中線上、臍中央の下方2寸" },
+{ name: "三焦兪", meridian: "手の少陽三焦経", types: ["兪穴"], loc: "腰部、第1腰椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 11. 足の少陽胆経
+{ name: "足竅陰", meridian: "足の少陽胆経", types: ["井(金)穴"], loc: "足の第4指、末節骨外側、爪甲角の近位外方1分(指寸)、爪甲外側縁の垂線と爪甲基底部の水平線との交点" },
+{ name: "侠渓", meridian: "足の少陽胆経", types: ["榮(水)穴"], loc: "足背、第4・第5指間、みずかきの近位、赤白肉際" },
+{ name: "足臨泣", meridian: "足の少陽胆経", types: ["兪(木)穴"], loc: "足背、第4・第5中足骨底接合部の遠位、第5指の長指伸筋腱外側の陥凹部" },
+{ name: "陽輔", meridian: "足の少陽胆経", types: ["経(火)穴"], loc: "下腿外側、腓骨の前方、外果尖の上方4寸" },
+{ name: "陽陵泉", meridian: "足の少陽胆経", types: ["合(土)穴"], loc: "下腿外側、腓骨頭前下方の陥凹部" },
+{ name: "丘墟", meridian: "足の少陽胆経", types: ["原穴"], loc: "足関節前外側、長指伸筋腱外側の陥凹部、外果尖の前下方" },
+{ name: "外丘", meridian: "足の少陽胆経", types: ["郄穴"], loc: "下腿外側、腓骨の前方、外果尖の上方7寸" },
+{ name: "光明", meridian: "足の少陽胆経", types: ["絡穴"], loc: "下腿外側、腓骨の前方、外果尖の上方5寸" },
+{ name: "日月", meridian: "足の少陽胆経", types: ["募穴"], loc: "前胸部、第7肋間、前正中線の外方4寸" },
+{ name: "胆兪", meridian: "足の少陽胆経", types: ["兪穴"], loc: "上背部、第10胸椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" },
+// 12. 足の厥陰肝経
+{ name: "大敦", meridian: "足の厥陰肝経", types: ["井(木)穴"], loc: "足の第1指、末節骨外側、爪甲角の近位外方1分(指寸)、爪甲外側縁の垂線と爪甲基底部の水平線との交点" },
+{ name: "行間", meridian: "足の厥陰肝経", types: ["榮(火)穴"], loc: "足背、第1・第2指間、みずかきの近位、赤白肉際" },
+{ name: "太衝", meridian: "足の厥陰肝経", types: ["兪(土)穴", "原穴"], loc: "足背、第1・第2中足骨間、中足骨底接合部遠位の陥凹部、足背動脈拍動部" },
+{ name: "中封", meridian: "足の厥陰肝経", types: ["経(金)穴"], loc: "足関節前内側、前脛骨筋腱内側の陥凹部、内果尖の前方" },
+{ name: "曲泉", meridian: "足の厥陰肝経", types: ["合(水)穴"], loc: "膝内側、半腱・半膜様筋腱内側の陥凹部、膝窩横紋の内側端" },
+{ name: "中都", meridian: "足の厥陰肝経", types: ["郄穴"], loc: "下腿前内側、脛骨内側面の中央、内果尖の上方7寸" },
+{ name: "蠡溝", meridian: "足の厥陰肝経", types: ["絡穴"], loc: "下腿前内側、脛骨内側面の中央、内果尖の上方5寸" },
+{ name: "期門", meridian: "足の厥陰肝経", types: ["募穴"], loc: "前胸部、第6肋間、前正中線の外方4寸" },
+{ name: "肝兪", meridian: "足の厥陰肝経", types: ["兪穴"], loc: "上背部、第9胸椎棘突起下縁と同じ高さ、後正中線の外方1寸5分" }
+];
+// 虫食い抽出用キーワード候補（尺側・橈側、筋・腱、◯寸）
+const BLANK_PATTERNS = [
+// ◯寸5分・◯寸・◯分
+/\d+寸\d+分/g,
+/\d+寸/g,
+/\d+分/g,
+// 筋・腱
+/長母指外転筋腱/g, /短母指伸筋腱/g, /上腕二頭筋腱/g, /長母指伸筋腱/g,
+/長指伸筋腱/g, /外側広筋/g, /大腿直筋腱/g, /前脛骨筋腱/g, /前脛骨筋/g,
+/尺側手根屈筋腱/g, /尺側手根屈筋/g, /長掌筋腱/g, /橈側手根屈筋腱/g,
+/総指伸筋腱/g, /半腱様筋腱/g, /半腱・半膜様筋腱/g, /腓腹筋外側頭/g, /アキレス腱/g,
+// 尺側・橈側
+/尺側/g, /橈側/g
+];
+// ダミー選択肢プール
+const DUMMY_SUN = ["1分", "5分", "1寸", "1寸5分", "2寸", "3寸", "4寸", "5寸", "6寸", "7寸", "8寸"];
+const DUMMY_MUSCLE = [
+"長母指外転筋腱", "短母指伸筋腱", "上腕二頭筋腱", "長母指伸筋腱",
+"長指伸筋腱", "前脛骨筋腱", "前脛骨筋", "尺側手根屈筋腱",
+"長掌筋腱", "橈側手根屈筋腱", "総指伸筋腱", "アキレス腱", "半腱様筋腱"
+];
+const DUMMY_SIDE = ["尺側", "橈側", "内側", "外側"];
+// 効果音（Web Audio API）
+const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+function playSound(isCorrect) {
+if (audioCtx.state === 'suspended') audioCtx.resume();
+const now = audioCtx.currentTime;
+if (isCorrect) {
+// ピンポン音
+const osc1 = audioCtx.createOscillator();
+const gain1 = audioCtx.createGain();
+osc1.type = 'sine';
+osc1.frequency.setValueAtTime(880, now);
+osc1.frequency.setValueAtTime(1108.73, now + 0.12);
+gain1.gain.setValueAtTime(0.25, now);
+gain1.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
+osc1.connect(gain1);
+gain1.connect(audioCtx.destination);
+osc1.start(now);
+osc1.stop(now + 0.45);
+} else {
+// ブブー音
+const osc = audioCtx.createOscillator();
+const gain = audioCtx.createGain();
+osc.type = 'sawtooth';
+osc.frequency.setValueAtTime(150, now);
+osc.frequency.setValueAtTime(130, now + 0.18);
+gain.gain.setValueAtTime(0.2, now);
+gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
+osc.connect(gain);
+gain.connect(audioCtx.destination);
+osc.start(now);
+osc.stop(now + 0.4);
+}
+}
+function showFeedback(isCorrect, callback) {
+playSound(isCorrect);
+const overlay = document.getElementById('feedback-overlay');
+overlay.innerHTML = isCorrect ? '' : '';
+overlay.classList.add('show');
+setTimeout(() => {
+overlay.classList.remove('show');
+if (callback) callback();
+}, 550);
+}
+// ユーティリティ
+function shuffle(arr) {
+const a = [...arr];
+for (let i = a.length - 1; i > 0; i--) {
+const j = Math.floor(Math.random() * (i + 1));
+[a[i], a[j]] = [a[j], a[i]];
+}
+return a;
+}
+function pickRandomChoices(correctItems, pool, count = 4) {
+const correct = Array.isArray(correctItems)
+? correctItems[Math.floor(Math.random() * correctItems.length)]
+: correctItems;
+const excludeSet = new Set(Array.isArray(correctItems) ? correctItems : [correctItems]);
+const filteredPool = shuffle(pool.filter(x => !excludeSet.has(x)));
+const choices = [correct, ...filteredPool.slice(0, count - 1)];
+return { correct, choices: shuffle(choices) };
+}
+// 問題プール取得
+function getQuestionPool() {
+const excludeBoYu = document.getElementById('exclude-bo-yu').checked;
+if (!excludeBoYu) return RAW_DATA;
+return RAW_DATA.filter(item => !item.types.includes("募穴") && !item.types.includes("兪穴"));
+}
+// 虫食い生成
+function createBlankQuestion(loc) {
+const matches = [];
+BLANK_PATTERNS.forEach(regex => {
+let m;
+const r = new RegExp(regex.source, 'g');
+while ((m = r.exec(loc)) !== null) {
+matches.push({ word: m[0], index: m.index });
+}
+});
+if (matches.length === 0) return null;
+// 重複位置を除外してランダムに1つ選択
+const target = matches[Math.floor(Math.random() * matches.length)];
+const maskedLoc = loc.slice(0, target.index) + <span class="blank-slot">［　？　］</span> + loc.slice(target.index + target.word.length);
+let pool = DUMMY_SIDE;
+if (target.word.includes("寸") || target.word.includes("分")) pool = DUMMY_SUN;
+else if (target.word.includes("筋") || target.word.includes("腱")) pool = DUMMY_MUSCLE;
+const { correct, choices } = pickRandomChoices(target.word, pool, 4);
+return { maskedLoc, correct, choices };
+}
+// 画面遷移
+let currentMode = 0;
+let currentItem = null;
+let m1Step = 0;
+function goHome() {
+document.getElementById('screen-top').classList.remove('hidden');
+document.getElementById('screen-mode1').classList.add('hidden');
+document.getElementById('screen-mode2').classList.add('hidden');
+document.getElementById('home-btn').classList.add('hidden');
+}
+function startMode(mode) {
+currentMode = mode;
+document.getElementById('screen-top').classList.add('hidden');
+document.getElementById('home-btn').classList.remove('hidden');
+if (mode === 1) {
+document.getElementById('screen-mode1').classList.remove('hidden');
+nextMode1();
+} else {
+document.getElementById('screen-mode2').classList.remove('hidden');
+nextMode2();
+}
+}
+/* ==================== モード1 ロジック ==================== */
+function nextMode1() {
+const pool = getQuestionPool();
+// 虫食い対象がある問題を優先（募穴・兪穴も含めほぼ全て該当するが念のため）
+let item = null;
+let blankData = null;
+for (let i = 0; i < 30; i++) {
+const candidate = pool[Math.floor(Math.random() * pool.length)];
+const b = createBlankQuestion(candidate.loc);
+if (b) { item = candidate; blankData = b; break; }
+}
+if (!item) {
+item = pool[Math.floor(Math.random() * pool.length)];
+}
+currentItem = { ...item, blankData };
+m1Step = 1;
+document.getElementById('m1-point-name').textContent = item.name;
+document.getElementById('m1-revealed').innerHTML = '';
+document.getElementById('m1-location-box').classList.add('hidden');
+renderMode1Step();
+}
+function renderMode1Step() {
+const choicesEl = document.getElementById('m1-choices');
+const stepLabel = document.getElementById('m1-step-label');
+choicesEl.innerHTML = '';
+if (m1Step === 1) {
+stepLabel.textContent = "ステップ1：経脈名を選択してください";
+const { choices } = pickRandomChoices(currentItem.meridian, MERIDIANS, 4);
+choices.forEach(c => {
+const btn = document.createElement('button');
+btn.className = 'choice-btn';
+btn.textContent = c;
+btn.onclick = () => handleMode1Choice(btn, c === currentItem.meridian, c);
+choicesEl.appendChild(btn);
+});
+} else if (m1Step === 2) {
+stepLabel.textContent = "ステップ2：兪穴・要穴を選択してください";
+const excludeBoYu = document.getElementById('exclude-bo-yu').checked;
+const validTypes = excludeBoYu
+? currentItem.types.filter(t => t !== "募穴" && t !== "兪穴")
+: currentItem.types;
+const typePool = excludeBoYu
+? ACU_TYPES.filter(t => t !== "募穴" && t !== "兪穴")
+: ACU_TYPES;
+const { choices } = pickRandomChoices(validTypes, typePool, 4);
+choices.forEach(c => {
+const btn = document.createElement('button');
+btn.className = 'choice-btn';
+btn.textContent = c;
+btn.onclick = () => handleMode1Choice(btn, validTypes.includes(c), validTypes.join("・"));
+choicesEl.appendChild(btn);
+});
+} else if (m1Step === 3) {
+if (!currentItem.blankData) {
+nextMode1();
+return;
+}
+stepLabel.textContent = "ステップ3：部位の［ ？ ］に入る語句を選択してください";
+document.getElementById('m1-location-box').classList.remove('hidden');
+document.getElementById('m1-location-text').innerHTML = currentItem.blankData.maskedLoc;
+currentItem.blankData.choices.forEach(c => {
+const btn = document.createElement('button');
+btn.className = 'choice-btn';
+btn.textContent = c;
+btn.onclick = () => handleMode1Choice(btn, c === currentItem.blankData.correct, c);
+choicesEl.appendChild(btn);
+});
+}
+}
+function handleMode1Choice(btn, isCorrect, revealedText) {
+if (isCorrect) {
+// 全ボタン無効化
+document.querySelectorAll('#m1-choices .choice-btn').forEach(b => b.style.pointerEvents = 'none');
+showFeedback(true, () => {
+if (m1Step === 1) {
+addRevealedTag(revealedText);
+m1Step = 2;
+renderMode1Step();
+} else if (m1Step === 2) {
+addRevealedTag(revealedText);
+m1Step = 3;
+renderMode1Step();
+} else if (m1Step === 3) {
+nextMode1();
+}
+});
+} else {
+btn.classList.add('disabled');
+showFeedback(false);
+}
+}
+function addRevealedTag(text) {
+const span = document.createElement('span');
+span.className = 'tag';
+span.textContent = text;
+document.getElementById('m1-revealed').appendChild(span);
+}
+/* ==================== モード2 ロジック ==================== */
+let m2State = {
+meridian: { selected: null, locked: false, correct: "" },
+type: { selected: null, locked: false, validList: [] },
+name: { selected: null, locked: false, correct: "" }
+};
+function nextMode2() {
+const pool = getQuestionPool();
+const item = pool[Math.floor(Math.random() * pool.length)];
+const excludeBoYu = document.getElementById('exclude-bo-yu').checked;
+const validTypes = excludeBoYu
+? item.types.filter(t => t !== "募穴" && t !== "兪穴")
+: item.types;
+const typePool = excludeBoYu
+? ACU_TYPES.filter(t => t !== "募穴" && t !== "兪穴")
+: ACU_TYPES;
+const namePool = pool.map(x => x.name);
+m2State = {
+meridian: { selected: null, locked: false, correct: item.meridian },
+type: { selected: null, locked: false, validList: validTypes },
+name: { selected: null, locked: false, correct: item.name }
+};
+document.getElementById('m2-location-text').textContent = item.loc;
+['meridian', 'type', 'name'].forEach(k => {
+document.getElementById(m2-mark-${k}).textContent = '';
+});
+renderM2Group('meridian', pickRandomChoices(item.meridian, MERIDIANS, 4).choices);
+renderM2Group('type', pickRandomChoices(validTypes, typePool, 4).choices);
+renderM2Group('name', pickRandomChoices(item.name, namePool, 4).choices);
+}
+function renderM2Group(key, choices) {
+const container = document.getElementById(m2-choices-${key});
+container.innerHTML = '';
+choices.forEach(c => {
+const btn = document.createElement('button');
+btn.className = 'choice-btn';
+btn.textContent = c;
+btn.onclick = () => {
+if (m2State[key].locked) return;
+container.querySelectorAll('.choice-btn').forEach(b => b.classList.remove('selected'));
+btn.classList.add('selected');
+m2State[key].selected = c;
+};
+container.appendChild(btn);
+});
+}
+function judgeMode2() {
+if (!m2State.meridian.selected || !m2State.type.selected || !m2State.name.selected) {
+alert("3つすべて選択してから「決定」を押してください。");
+return;
+}
+const resM = m2State.meridian.selected === m2State.meridian.correct;
+const resT = m2State.type.validList.includes(m2State.type.selected);
+const resN = m2State.name.selected === m2State.name.correct;
+updateM2Mark('meridian', resM);
+updateM2Mark('type', resT);
+updateM2Mark('name', resN);
+const allCorrect = resM && resT && resN;
+showFeedback(allCorrect, () => {
+if (allCorrect) {
+nextMode2();
+}
+});
+}
+function updateM2Mark(key, isCorrect) {
+const markEl = document.getElementById(m2-mark-${key});
+const container = document.getElementById(m2-choices-${key});
+if (isCorrect) {
+m2State[key].locked = true;
+markEl.innerHTML = '〇';
+container.querySelectorAll('.choice-btn').forEach(b => {
+if (b.textContent === m2State[key].selected) {
+b.classList.add('correct-lock');
+} else {
+b.classList.add('disabled');
+}
+});
+} else {
+markEl.innerHTML = '✕';
+container.querySelectorAll('.choice-btn').forEach(b => {
+if (b.textContent === m2State[key].selected) {
+b.classList.remove('selected');
+b.classList.add('disabled');
+}
+});
+m2State[key].selected = null;
+}
+}
+
