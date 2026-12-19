@@ -579,7 +579,7 @@ matches.push({ word: m.at(0), index: m.index });
 });
 if (matches.length === 0) return null;
 const target = matches.at(Math.floor(Math.random() * matches.length));
-const maskedLoc = loc.slice(0, target.index) + '［　？　］' + loc.slice(target.index + target.word.length);
+const maskedLoc = loc.slice(0, target.index) + '<span class="blank-slot">［　？　］</span>' + loc.slice(target.index + target.word.length);
 let pool = DUMMY_SIDE;
 if (target.word.indexOf("寸") !== -1 || target.word.indexOf("分") !== -1) {
 pool = DUMMY_SUN;
